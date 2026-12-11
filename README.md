@@ -2,7 +2,7 @@
 Mini project for Agile practical
 # Agile Team Project
 ## Project Title
-College Management System
+PG Management Syaytem
 ## Project Description
 This project is developed as part of the Agile Software Development
 Practical.
